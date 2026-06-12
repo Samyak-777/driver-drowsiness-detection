@@ -1,4 +1,4 @@
-# 🚗 Driver Drowsiness Detection System
+# Driver Drowsiness Detection System
 
 > A real-time, research-grade drowsiness detection system built with a **Hybrid CNN + Geometric + Temporal Smoothing** architecture, optimized for low-latency inference on consumer-grade GPUs (RTX 3050).
 
@@ -10,7 +10,7 @@
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 This system detects driver drowsiness in real-time by fusing three complementary signals:
 
@@ -24,9 +24,7 @@ All three signals are fused into a single **Temporal Drowsiness Score** with smo
 
 ---
 
-## 🏗️ Architecture
-
-Built using the **B.L.A.S.T. / A.N.T. 4-Layer Architecture**:
+## Architecture
 
 ```
 ITML/
@@ -52,27 +50,13 @@ ITML/
 │   └── yawn_model.pth      # MobileNetV2 yawn classifier weights
 │
 ├── data/                   # Processed datasets (not tracked in git)
-├── gemini.md               # Project Constitution (data schema, behavioral rules)
 ├── findings.md             # Research discoveries and constraints
 └── progress.md             # B.L.A.S.T. phase completion log
 ```
 
 ---
 
-## ⚙️ System Requirements
-
-| Requirement | Specification |
-|---|---|
-| **OS** | Windows 10/11 (Linux compatible with minor tweaks) |
-| **Python** | 3.9 or higher |
-| **GPU** | NVIDIA GPU with CUDA support (RTX 3050 tested — ≤3GB VRAM) |
-| **CUDA** | 12.1 |
-| **Webcam** | USB webcam (Camera index 0) |
-| **FPS Target** | ≥ 15 FPS real-time |
-
----
-
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Clone the Repository
 
@@ -115,7 +99,7 @@ Press **ESC** to exit cleanly.
 
 ---
 
-## 🧠 How It Works
+## How It Works
 
 ### Real-Time Inference Pipeline
 
@@ -160,7 +144,7 @@ Eye Aspect Ratio (EAR)    Mouth ROI → MobileNetV2
 
 ---
 
-## 📊 Output / Logging
+## Output / Logging
 
 Every frame produces a structured log entry written to `.tmp/`:
 
@@ -182,17 +166,7 @@ Every frame produces a structured log entry written to `.tmp/`:
 
 ---
 
-## 🔧 Configuration & Behavioral Rules
-
-See [`gemini.md`](gemini.md) — the Project Constitution — for:
-- Full data schema (input/output shapes)
-- All behavioral rules (false positive prevention, temporal smoothing parameters)
-- Performance constraints (VRAM budget, FPS floor, model selection rationale)
-- Architectural invariants
-
----
-
-## 🏋️ Training the Yawn Classifier
+## Training the Yawn Classifier
 
 ```bash
 python pipelines/training_pipeline.py
@@ -202,44 +176,21 @@ python pipelines/training_pipeline.py
 - Inference: **FP16 / autocast** (halves VRAM usage)
 - Dataset: Place yawn/no-yawn images in `data/processed/` with class subfolders
 
----
-
-## 📈 Performance (RTX 3050, 4GB VRAM)
-
-| Metric | Target | Achieved |
-|---|---|---|
-| Inference FPS | ≥ 15 FPS | ✅ ~25 FPS |
-| VRAM Usage | ≤ 3 GB | ✅ ~1.8 GB (FP16) |
-| Alert Latency | < 1 second | ✅ ~0.5 seconds |
-| False Positive Rate | Minimal | ✅ Temporal smoothing applied |
 
 ---
 
-## 🗂️ Project Phases (B.L.A.S.T. Protocol)
-
-| Phase | Status | Description |
-|---|---|---|
-| **Blueprint** | ✅ Complete | System design, data schema, behavioral rules defined |
-| **Link** | ✅ Complete | PyTorch CUDA, OpenCV, MediaPipe connectivity verified |
-| **Architect** | ✅ Complete | 4-layer modular codebase built and tested |
-| **Stylize** | ✅ Complete | OpenCV HUD overlay, threaded audio alerts, red-border flash |
-| **Trigger** | ✅ Complete | Batch launcher deployed, system validated |
-
----
-
-## 🤝 Contributing
+## Contributing
 
 Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
 
 ---
 
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+## License
+This project is licensed under the **MIT License**, see the [LICENSE](LICENSE) file for details.
 
 ---
 
-## 👤 Author
+## Author
 
 **Samyak Borkar**  
-[GitHub](https://github.com/samyakborkar) · [Email](mailto:samyakborkar65@gmail.com)
+[GitHub](https://github.com/Samyak-777) · [Email](mailto:samyakborkar65@gmail.com)
