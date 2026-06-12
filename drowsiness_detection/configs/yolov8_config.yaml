@@ -1,0 +1,11 @@
+# configs/yolov8_config.yaml
+path: ../drowsiness_detection/data/processed  # root dir
+train: train/2_drowsy                         # train images
+val: val/2_drowsy                             # val images
+test:                                         # test images (optional)
+
+# Classes
+names:
+  0: Alert
+  1: Low Vigilance
+  2: Drowsy

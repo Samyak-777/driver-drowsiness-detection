@@ -1,0 +1,2 @@
+model,night_accuracy
+models/mobilenet_best.pt,0.45463414634146343

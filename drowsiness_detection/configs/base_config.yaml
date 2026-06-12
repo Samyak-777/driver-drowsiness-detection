@@ -1,0 +1,25 @@
+# Global configuration for Drowsiness Detection System
+
+project_name: "driver-drowsiness-detection"
+global_seed: 42
+
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  annotations: "data/annotations"
+  models_dir: "models"
+  runs_dir: "runs"
+
+hardware:
+  device: "cuda:0"
+  num_workers: 8
+  pin_memory: true
+  amp_enabled: true
+
+thresholds:
+  perclos_window_sec: 60
+  perclos_danger_pct: 15.0
+  ear_closure: 0.25
+  mar_yawn: 0.6
+  consecutive_frames_yawn: 45
+  pitch_danger: 15.0

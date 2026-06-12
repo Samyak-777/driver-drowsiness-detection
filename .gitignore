@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# Virtual Environments
+venv/
+env/
+.venv/
+.env/
+
+# Temporary / Intermediate files
+.tmp/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Large binary model weights (tracked via Git LFS or downloaded separately)
+models/*.pth
+models/*.pt
+*.pt
+*.pth
+
+# Dataset / raw data (too large for GitHub)
+dataset/
+data/raw/
+data/processed/
+drowsiness_detection/data/
+drowsiness_detection/dataset/
+
+# Training run artifacts (TensorBoard events, YOLO runs, etc.)
+runs/
+drowsiness_detection/runs/
+
+# Compiled/exported models inside subproject
+drowsiness_detection/models/*.joblib
+drowsiness_detection/yolo*.pt
+
+# Virtual environment inside subproject
+drowsiness_detection/venv/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
